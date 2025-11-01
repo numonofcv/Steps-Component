@@ -1,0 +1,49 @@
+.steps{
+  width: 40%;
+  margin: 3rem auto;
+  text-align: center;
+  height: 360px;
+  background-color: #C8C8C8;
+  border-radius: 10px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.numbers{
+  display: flex;
+  flex-direction:row;
+  justify-content: space-between;
+  .number{
+    width: 10px;
+    height: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    border-radius: 50%;
+    background-color: #b9b4b4;
+     &.active {
+    background-color: #1976d2;
+    color: white;
+    transform: scale(1.1);
+  }
+  }
+}
+.message{
+  font-size: 24px;
+  font-weight: 600;
+}
+.buttons{
+  display: flex;
+  flex-direction:row;
+  justify-content: space-between;
+}
+button{
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 11px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+}
